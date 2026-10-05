@@ -3,6 +3,10 @@
 One entry per tag, newest first, kept up to date as changes are committed (rule: `CLAUDE.md`,
 Changelog). Milestone tags (`ms-…`) record internal progress and are not releases (ADR 0003).
 
+## ms-m5-linux (not yet tagged)
+
+- M5 (Linux) plan decisions: Linux is verified in arm64 VMs on the Mac (Ubuntu 26.04 LTS, Debian 13, Rocky Linux 10; an Ubuntu desktop VM for polkit and the keyring); polkit step-up is built; secrets written after `ecf service install` on headless Linux will reach the service through a unit refresh; linger is checked; the closing run is a Linux shadow run (OD-411 to OD-420).
+
 ## ms-v1.5-outbound-ops (2026-10-04)
 
 - `ecf approve <id>` now shows what you approve before it acts (each action, a send's recipient, a draft's whole text) and asks; `--yes` skips the question. `ecf item show` lists an undecided proposal too. Found in the closing run: a draft could be approved at the computer without being seen.
